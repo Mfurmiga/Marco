@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Gerador de QR Code para Eventos",
+  "description": "Um aplicativo para gerar e validar QR codes para controle de acesso em eventos. Cada QR code pode ser usado múltiplas vezes, ideal para famílias ou grupos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
